@@ -1,0 +1,17 @@
+[package]
+name = "rlpenc-cli"
+version = "0.1.0"
+edition = "2021"
+authors = ["Lotte Mulder"]
+license = "MIT"
+description = "A small Rust RLP encoder for nested hex byte lists."
+
+[lib]
+name = "rlpenc"
+path = "src/lib.rs"
+
+[[bin]]
+name = "rlpenc"
+path = "src/main.rs"
+
+[dependencies]
